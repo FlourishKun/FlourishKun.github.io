@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Flourish</title>
+  <meta name="description" content="Flourish — a builder who ships software end to end.">
+  <meta name="theme-color" content="#090909">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Flourish">
+  <meta property="og:description" content="A builder who ships software end to end.">
+  <meta property="og:url" content="https://flourishkun.github.io/">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Ccircle cx='8' cy='8' r='5' fill='%23a78bfa'/%3E%3C/svg%3E">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://cdn.simpleicons.org" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=DM+Serif+Display:ital@0;1&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script>document.documentElement.classList.add('js');</script>
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+
+  <!-- Background: glows, cursor spotlight, stars, and floating tiles (filled by js/main.js) -->
+  <div class="bg" aria-hidden="true">
+    <div class="glow glow--top"></div>
+    <div class="glow glow--bottom"></div>
+    <div class="spotlight"></div>
+    <div class="star star--glow" style="top:12%;left:7%;width:2px;height:2px;"></div>
+    <div class="star" style="top:28%;left:11%;width:1.5px;height:1.5px;"></div>
+    <div class="star star--glow" style="top:50%;left:4%;width:2px;height:2px;"></div>
+    <div class="star" style="top:68%;left:9%;width:1.5px;height:1.5px;"></div>
+    <div class="star star--glow" style="top:17%;right:7%;width:2px;height:2px;"></div>
+    <div class="star" style="top:38%;right:11%;width:1.5px;height:1.5px;"></div>
+    <div class="star star--glow" style="top:62%;right:5%;width:2px;height:2px;"></div>
+    <div class="tiles"></div>
+  </div>
+
+  <div class="page">
+    <div class="wrap">
+
+      <!-- HEADER -->
+      <header class="site-header">
+        <span class="brand"><span class="brand__dot"></span>Flourish</span>
+        <nav class="nav" aria-label="Main">
+          <a href="#about" class="nav__link is-active">About</a>
+          <a href="https://github.com/FlourishKun?tab=repositories" class="nav__link">Projects</a>
+          <div class="nav__divider"></div>
+          <!-- TODO: replace # with your X profile URL -->
+          <a href="#" class="nav__icon" aria-label="X (Twitter)">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.746l7.73-8.835L1.254 2.25H8.08l4.253 5.622zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+          </a>
+          <a href="https://github.com/FlourishKun" class="nav__icon" aria-label="GitHub">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+          </a>
+          <!-- TODO: replace # with your LinkedIn profile URL -->
+          <a href="#" class="nav__icon" aria-label="LinkedIn">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+          </a>
+        </nav>
+      </header>
+
+      <main>
+        <!-- HERO -->
+        <section class="hero reveal">
+          <h1 class="hero__title">hi! i'm flourish</h1>
+          <p class="hero__lead">I'm a builder. I like taking an idea from a napkin sketch to something real people use every day.</p>
+        </section>
+
+        <!-- ABOUT -->
+        <section id="about" class="reveal">
+          <h2 class="eyebrow">About</h2>
+          <div class="about">
+            <p>
+              I build software end to end: Python &amp; FastAPI backends, React &amp; Next.js frontends, Postgres underneath, and the deploy pipeline that ships it. Most of what I make starts as a messy real-world process and ends as a tool that quietly does the work.
+            </p>
+            <p>
+              Right now I'm building internal tools, automations (hello, Google Apps Script) and products, and shipping side projects on <a href="https://github.com/FlourishKun">GitHub</a>. Outside of work, I try to learn something new every week and build in public when I can.
+            </p>
+          </div>
+        </section>
+
+        <!-- BELIEFS -->
+        <section class="reveal">
+          <h2 class="eyebrow">Things I believe in</h2>
+          <div class="beliefs">
+            <div class="card belief">ship it, then make it beautiful</div>
+            <div class="card belief belief--italic">a working prototype beats a perfect spec</div>
+            <div class="card belief">boring tech is a feature</div>
+            <div class="card belief">automate it the <em>second</em> time</div>
+            <div class="card belief">talk to the people who'll use it</div>
+            <div class="card belief">small tools, big leverage</div>
+          </div>
+        </section>
+
+        <!-- SKILLS
+             Logos come from simpleicons.org: https://cdn.simpleicons.org/<slug>[/<hex color>]
+             To swap one, change the slug (find slugs at simpleicons.org).
+             The floating background tiles reuse these logos automatically. -->
+        <section class="reveal">
+          <h2 class="eyebrow">Skills I know</h2>
+          <div class="skills">
+            <div class="card skill"><img src="https://cdn.simpleicons.org/python" alt="" width="28" height="28"><span>Python</span></div>
+            <div class="card skill"><img src="https://cdn.simpleicons.org/typescript" alt="" width="28" height="28"><span>TypeScript</span></div>
+            <div class="card skill"><img src="https://cdn.simpleicons.org/fastapi" alt="" width="28" height="28"><span>FastAPI</span></div>
+            <div class="card skill"><img src="https://cdn.simpleicons.org/react" alt="" width="28" height="28"><span>React</span></div>
+            <div class="card skill"><img src="https://cdn.simpleicons.org/nextdotjs/e8e4de" alt="" width="28" height="28"><span>Next.js</span></div>
+            <div class="card skill"><img src="https://cdn.simpleicons.org/tailwindcss" alt="" width="28" height="28"><span>Tailwind CSS</span></div>
+            <div class="card skill"><img src="https://cdn.simpleicons.org/postgresql" alt="" width="28" height="28"><span>PostgreSQL</span></div>
+            <div class="card skill"><img src="https://cdn.simpleicons.org/supabase" alt="" width="28" height="28"><span>Supabase</span></div>
+            <div class="card skill"><img src="https://cdn.simpleicons.org/docker" alt="" width="28" height="28"><span>Docker</span></div>
+            <div class="card skill"><img src="https://cdn.simpleicons.org/figma" alt="" width="28" height="28"><span>Figma</span></div>
+          </div>
+        </section>
+
+        <!-- LIKES / DISLIKES -->
+        <section class="likes reveal">
+          <h2 class="eyebrow">Things I like</h2>
+          <ul class="pills">
+            <li class="pill">shipping on a friday</li>
+            <li class="pill">open-source</li>
+            <li class="pill">clean database schemas</li>
+            <li class="pill">keyboard shortcuts</li>
+            <li class="pill">side projects</li>
+            <li class="pill">well-named variables</li>
+            <li class="pill">cli</li>
+            <li class="pill">dark mode</li>
+            <li class="pill">asking llms first</li>
+            <li class="pill">whiteboard sketches</li>
+            <li class="pill">fast feedback loops</li>
+            <li class="pill">chai</li>
+            <li class="pill">building in public</li>
+            <li class="pill">tools that just work</li>
+          </ul>
+
+          <h2 class="eyebrow">Things I don't like</h2>
+          <ul class="pills">
+            <li class="pill pill--dislike">meetings that could've been a message</li>
+            <li class="pill pill--dislike">flaky tests</li>
+          </ul>
+        </section>
+      </main>
+
+      <!-- FOOTER / CONTACT -->
+      <footer class="site-footer">
+        <p>
+          I love building with people and I write back. <a href="mailto:flourishkun@protonmail.com">say hi!</a><br>
+          <small>(flourishkun@protonmail.com · email works best)</small>
+        </p>
+        <span class="colophon">Flourish · <span id="year">2026</span></span>
+      </footer>
+
+    </div>
+  </div>
+
+</body>
+</html>
